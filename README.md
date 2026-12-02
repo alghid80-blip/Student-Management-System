@@ -1,2 +1,4 @@
-# Student-Management-System
-A simple system to manage student information and records
+# Student Management System
+
+This project is a Student Management System
+It helps users manage student information and keep student records organized
